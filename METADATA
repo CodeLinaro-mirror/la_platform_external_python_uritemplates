@@ -5,11 +5,12 @@ third_party {
     type: HOMEPAGE
     value: "https://pypi.org/project/uritemplate"
   }
-  url {
-    type: GIT
+  identifier {
+    type: "Git"
     value: "https://github.com/python-hyper/uritemplate"
+    version: "d894d25e6b1987db346b79bc60e54210015c2f5d"
+    closest_version: "3.0.1"
   }
-  version: "3.0.1"
   license_type: NOTICE
   last_upgrade_date {
     year: 2019
